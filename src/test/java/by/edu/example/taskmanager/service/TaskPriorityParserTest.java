@@ -25,6 +25,11 @@ class TaskPriorityParserTest {
     }
 
     @Test
+    void treatsBlankParameterAsAbsent() {
+        assertNull(parser.parse("   "));
+    }
+
+    @Test
     void wrapsOriginalParsingExceptionAsCause() {
         InvalidTaskPriorityException exception = assertThrows(
                 InvalidTaskPriorityException.class,
