@@ -36,7 +36,6 @@ public class TaskService {
             throw new InvalidTaskDataException("Название задачи не должно быть пустым");
         }
 
-        System.out.println("temporary defect");
         TaskPriority effectivePriority = priority == null ? TaskPriority.NORMAL : priority;
         log.debug("Creating task; priority={}", effectivePriority);
 
